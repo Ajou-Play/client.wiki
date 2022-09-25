@@ -1,13 +1,13 @@
 [참고](https://blog.bitsrc.io/vite-is-better-than-webpack-d5dd59610d56)
 
-[ 문제 사항 제시 ]
+## [ 문제 사항 제시 ]
 
 Webpack을 사용한 React 개발에서는,
 Webpack이 전체 JavaScript 파일을 크롤링하여 애플리케이션을 제공하기 때문에 개발 서버를 실행하는데 많은 시간이 소모가 된다.
 
 뿐만아니라, JavaScript 코드를 Webpack을 사용하여 번들링하고, 서버에서는 번들링된 파일을 다시 브라우저에 반영하기 위해 약 10초의 시간이 더 소모된다고 한다.
 
-[ 해결책 ]
+## [ 해결책 ]
 
 Webpack과 같은 번들링 도구인 Vite는
 
