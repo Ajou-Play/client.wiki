@@ -1,21 +1,20 @@
-# [ 폴더구조 예시 ]
-- components
- - common
- - dashboard
-  - dashboardLeftTab
-  - dashboardRightTab
-      - dashboardRightTab.tsx
-      - dashboardRightTab.hook.tsx
-      - dashboardRightTab.style.tsx
-  - index.tsx
- - login
- - index.tsx
-- pages
- - login
- - dashboard
-  - channel
-   - group
+# [ Alias ]
 
+- Component => @Component
+- Hook => @Hook
+- Page => @Page
+
+# [ 폴더구조 예시 ]
+
+```tsx=
+- Component
+  - Button
+    - index.ts
+    - Button.tsx // in Style, Type , ...
+    - Button.hook.tsx
+    - Button.util.tsx
+  ...
+```
 
 
 # [ constant : SNAKE_CASE (with Capital Letter) ]
@@ -43,28 +42,15 @@ const functionalComponent = ({...props}) => {} ❌ <br />
 type Props = { ... } ✅ <br />
 interface Props { ... } ❌ <br />
 
-- css : sticky
+# [ CSS ]
+
+- css : sticky vs tailwind
+[discussion](https://github.com/Ajou-Play/client/discussions/6)
+
+# [ 전역 상태 관리 ]
+
 - 전역상태는 우선 context => 나중에 고민
-- 서버 상태관리 rtk
-- 의존성 ( 리팩토링 나중에 )
-- 추상화 ( 코드리뷰 많이 )
-- 라이브러리 X => 빠르게 구현 O 쓰자
-- CI,
-    - husky( pre-push test, pre-commit lint-staged ) ,
-    - issue Template,
-        - 왜 이 issue가 필요한지 ?
-        - Todo
-    - PR Template,
-        - What is this PR?
-        - Changes
-        - ScreenShot
-        - Discussion
-        -Test CheckList
-    - discussion,
-    - 문서화 ( wiki )
-        - component 문서화
-        - test 문서화
 
-- eslint,prettier
+# [ 서버 상태 관리 ]
 
-
+- 나중에
